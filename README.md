@@ -26,6 +26,7 @@ See also my list [Learn CS](https://github.com/fpsvogel/learn-cs).
 - [ ] [Modern C](https://gustedt.gitlabpages.inria.fr/modern-c/)
 - [ ] [Understanding and Using C Pointers](http://www.r-5.org/files/books/computers/compilers/writing/Richard_Reese-Understanding_and_Using_C_Pointers-EN.pdf)
 - [ ] [C Interfaces and Implementations](http://www.r-5.org/files/books/computers/languages/c/mod/David_R_Hanson-C_Interfaces_and_Implementations-EN.pdf)
+- [ ] [Fluent C](https://www.oreilly.com/library/view/fluent-c/9781492097273/)
 
 ## Exercises
 
