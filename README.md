@@ -11,7 +11,6 @@ See also my list [Learn CS](https://github.com/fpsvogel/learn-cs).
 - [Dev tools](#dev-tools)
 - [Garbage collection](#garbage-collection)
 - [Scripting](#scripting)
-- [Better standard libraries](#better-standard-libraries)
 - [Assembly](#assembly)
 - [Game programming](#game-programming)
 - [Codebases to read through](#codebases-to-read-through)
@@ -56,13 +55,6 @@ See also my list [Learn CS](https://github.com/fpsvogel/learn-cs).
 - [Intro to C scripting](https://www.instantcompiler.com/introscriptingc.htm)
 - [Reddit thread](https://www.reddit.com/r/C_Programming/comments/1x2k1y0/compiling_c_is_so_fast_that_i_use_it_as_a)
 
-## Better standard libraries
-
-- [GLib](https://github.com/GNOME/glib)
-- [M*LIB](https://github.com/P-p-H-d/mlib)
-- [sp](https://github.com/tspader/sp)
-- [STC](https://github.com/stclib/STC)
-
 ## Assembly
 
 - [ ] [MIPS on Exercism](https://exercism.org/tracks/mips)
@@ -86,6 +78,10 @@ See also my list [Learn CS](https://github.com/fpsvogel/learn-cs).
 - [NetBSD](https://github.com/NetBSD/src) ([tour](https://www.feyrer.de/NetBSD/tour-de-source.html))
 - [Redis](https://github.com/antirez/redis)
 - [PostgreSQL](https://github.com/postgres/postgres)
+
+# Misc.
+
+- "Better standard libraries" in [my C star list](https://github.com/stars/fpsvogel/lists/c) on GitHub
 
 ## Other lists
 
