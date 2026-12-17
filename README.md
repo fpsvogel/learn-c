@@ -27,6 +27,7 @@ See also my list [Learn CS](https://github.com/fpsvogel/learn-cs).
 - [ ] [Understanding and Using C Pointers](http://www.r-5.org/files/books/computers/compilers/writing/Richard_Reese-Understanding_and_Using_C_Pointers-EN.pdf)
 - [ ] [C Interfaces and Implementations](http://www.r-5.org/files/books/computers/languages/c/mod/David_R_Hanson-C_Interfaces_and_Implementations-EN.pdf)
 - [ ] [Fluent C](https://www.oreilly.com/library/view/fluent-c/9781492097273/)
+- [ ] [Effective C](https://nostarch.com/effective-c-2nd-edition)
 
 ## Reference
 
@@ -65,6 +66,7 @@ See also my list [Learn CS](https://github.com/fpsvogel/learn-cs).
 
 - [Text editor](https://viewsourcecode.org/snaptoken/kilo)
 - [Text adventure](https://helderman.github.io/htpataic/htpataic01.html) and [Knuth's C port of Colossal Cave Adventure](http://www.literateprogramming.com/adventure.pdf) <!-- on literate programming, cf. https://entangled.github.io >
+- [SQLite clone](https://cstack.github.io/db_tutorial/)
 
 ## Game programming
 
